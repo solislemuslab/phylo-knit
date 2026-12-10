@@ -24,11 +24,12 @@ input to that server.
 git clone https://github.com/solislemuslab/phylo-knit.git
 cd phylo-knit
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
-On Windows, use `.venv\Scripts\pip` and `.venv\Scripts\python` instead of
-`.venv/bin/pip` and `.venv/bin/python`.
+On Windows, use `.venv\Scripts\python` instead of `.venv/bin/python`. (Run
+pip as `python -m pip`, as `.venv\Scripts\pip` may not exist with newer
+versions of Python.)
 
 ### Start the server
 
