@@ -12,16 +12,12 @@ authors:
     orcid: 0000-0003-0577-0218
     affiliation: 1
   - name: Marianne Bjørner
-    orcid: 
     affiliation: 1
   - name: Harnoor Singh
-    orcid: 
     affiliation: 2
   - name: Naman Kanwar
-    orcid: 
     affiliation: 2
   - name: Fardeen Meeran
-    orcid: 
     affiliation: 1
   - name: Claudia Solís-Lemus
     orcid: 0000-0002-9789-8915
@@ -150,7 +146,7 @@ and the supported input formats.
 `phylo-knit` has been used in our research group to assess its performance. It also serves an established user community: HyDe
 [@blischak2018hyde] has been cited more than 300 times. HyDe reports its results
 as a table of separate tests on three taxa, and `phylo-knit` lets its users view
-these results together as a single network without writing code. Examples using HyDe output files are included in the repository, so that users of HyDe can be tried `phylo-knit` directly.
+these results together as a single network without writing code. Examples using HyDe output files are included in the repository, so that users of HyDe can try `phylo-knit` directly.
 
 # AI usage disclosure
 
