@@ -24,15 +24,15 @@ authors:
     orcid: 
     affiliation: 1
   - name: Claudia Solís-Lemus
-    orcid: 
+    orcid: 0000-0002-9789-8915
     affiliation: 1
     corresponding: true
 affiliations:
-  - name: AFFILIATION 1 (to fill in)
+  - name: University of Wisconsin-Madison
     index: 1
-  - name: AFFILIATION 2 (to fill in)
+  - name: George State University
     index: 2
-date: 24 November 2026
+date: 22 December 2026
 bibliography: paper.bib
 ---
 
@@ -112,7 +112,7 @@ address.
 
 On the server, networks are read, re-rooted, and pruned with PhyloNetworks,
 which is called from the Python server through juliacall. Julia [@bezanson2017julia]
-and PhyloNetworks are automatically on first use. Triplets are
+and PhyloNetworks are installed automatically on first use. Triplets are
 passed to LEV1ATHAN, which builds a level-1 network and returns it in extended
 Newick format. Each network is then converted to a graph representation that is
 drawn on the client using a d3 force-directed layout. Network modifications made
@@ -147,26 +147,24 @@ and the supported input formats.
 
 # Research impact statement
 
-<!-- TODO (authors): JOSS asks for evidence of use, not plans: papers, theses,
-courses or groups that have used phylo-knit, and how. -->
+`phylo-knit` has been used in our research group to assess its performance. It also serves an established user community: HyDe
+[@blischak2018hyde] has been cited more than 300 times. HyDe reports its results
+as a table of separate tests on three taxa, and `phylo-knit` lets its users view
+these results together as a single network without writing code. Examples using HyDe output files are included in the repository, so that users of HyDe can be tried `phylo-knit` directly.
 
 # AI usage disclosure
 
-The `phylo-knit` project was originally developed entirely by human authors
-without the use of AI. Generative AI was used only recently to
-fix some bugs, revise the documentation, and revise facts in the
-text. All AI-assisted changes were reviewed and verified by the authors.
+`phylo-knit` was designed and originally developed entirely by human authors without the use of generative AI. Generative AI through Claude Opus 5.5 (Anthropic) was recently used to assist in preparing the software for publication by updating the Python-Julia interface and dependencies, writing the test suite and continuous integration workflow, finding and fixing bugs, removing unused code, and writing much of the current documentation. It also wrote a first draft of this paper, which the authors then revised and polished. The authors reviewed, edited, and validated all AI-assisted changes to the code, documentation, and paper, and made all the core design decisions.
 
 # Acknowledgements
 
-<!-- TODO (authors): funding sources and grant numbers; contributors who are
-not authors (for example, the GitHub user ritikam30 and Arrigo Coen). -->
+This work was supported by the National Science Foundation (DEB-2144367 to CSL).
 
 # Figures
 
 ![The `phylo-knit` interface showing a network with ten taxa and two
 reticulations, drawn from extended Newick input. Leaves, hybrid nodes and the
-root are coloured differently; the menus at the top give access to the inputs,
+root are colored differently; the menus at the top give access to the inputs,
 the display settings and the downloads.\label{fig:screenshot}](figure1.png)
 
 # References
