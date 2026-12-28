@@ -80,6 +80,7 @@ sends back.
   builds a level-1 network from triplets.
 - `NewickToTriplet.jar`: from the same package; it lists the triplets of a
   backbone tree.
+- `lev1athan/`: the source code and license (GPL v3) of these two jar files.
 - `juliapkg.json`: the Julia version and packages that juliacall installs.
 
 When the user's input has a problem, the server answers with status 400 and a

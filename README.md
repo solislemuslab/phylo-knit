@@ -192,3 +192,10 @@ input, please also cite LEV1ATHAN, and for HyDe input, HyDe itself.
 ## License
 
 Copyright (c) 2023 Solis-Lemus lab. phylo-knit is released under the [MIT License](LICENSE).
+
+The LEV1ATHAN programs in `src/Server/` (`Lev1athan.jar` and
+`NewickToTriplet.jar`) are by Huber, van Iersel, Kelk and Suchecki. They are not
+covered by the MIT License: they are distributed under the
+[GNU General Public License, version 3](src/Server/lev1athan/COPYING). Their
+source code and copyright notices are in
+[`src/Server/lev1athan/`](src/Server/lev1athan/README.md).
