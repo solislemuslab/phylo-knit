@@ -26,7 +26,7 @@ authors:
 affiliations:
   - name: University of Wisconsin-Madison
     index: 1
-  - name: George State University
+  - name: Georgia State University
     index: 2
 date: 22 December 2026
 bibliography: paper.bib
@@ -150,11 +150,11 @@ these results together as a single network without writing code. Examples using 
 
 # AI usage disclosure
 
-`phylo-knit` was designed and originally developed entirely by human authors without the use of generative AI. Generative AI through Claude Opus 5.5 (Anthropic) was recently used to assist in preparing the software for publication by updating the Python-Julia interface and dependencies, writing the test suite and continuous integration workflow, finding and fixing bugs, removing unused code, and writing much of the current documentation. It also wrote a first draft of this paper, which the authors then revised and polished. The authors reviewed, edited, and validated all AI-assisted changes to the code, documentation, and paper, and made all the core design decisions.
+`phylo-knit` was designed and originally developed entirely by human authors without the use of generative AI. Generative AI through Claude Opus 5.5 (Anthropic) was recently used to assist in preparing the software for publication by updating the Python-Julia interface and dependencies, writing the test suite and continuous integration workflow, finding and fixing bugs, removing unused code, and writing much of the current documentation. It also wrote a first draft of this paper, which the authors then revised and polished. Claude Opus 5.6 was used to check the revised text and to draft parts of the research impact statement and this disclosure. The authors reviewed, edited, and validated all AI-assisted changes to the code, documentation, and paper, and made all the core design decisions.
 
 # Acknowledgements
 
-This work was supported by the National Science Foundation (DEB-2144367 to CSL).
+This work was supported by the National Science Foundation (DEB-2144367 to CSL). We thank Steven Kelk for permission to distribute LEV1ATHAN with `phylo-knit`.
 
 # Figures
 
